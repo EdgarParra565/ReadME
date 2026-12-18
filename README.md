@@ -18,7 +18,7 @@ Incoming Software Development Engineer Intern at Amazon Web Services in New York
 
 **Incoming SDE Intern** · Amazon Web Services · New York, NY · May 2027 – Jul 2027
 
-**Software Engineer Co-Op** · IBM · Silicon Valley Lab, San Jose, CA · Sep 2026 – Dec 2026
+**Software Engineer Co-Op** · IBM · Silicon Valley Lab, San Jose, CA · Aug 2026 – Dec 2026
 
 Software engineer on the Db2 for z/OS team, working on IBM Dependency Based Build (DBB), the build platform replacing zBuild. Consolidating build metadata from static JSON and XML files into a relational database with a UI, and built a Java renderer, triggered through a Spring Boot endpoint, that regenerates and commits product-specific files whenever the metadata changes. Also porting CopySend into DBB as a Groovy job on our Jenkins pipeline, including APAR/PTF fix-driver support and a downlevel check so older load modules never overwrite newer ones.
 
